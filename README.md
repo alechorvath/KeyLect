@@ -1,8 +1,14 @@
 # KeyLect
 
-KeyLect is a top-down dungeon shooter. Fight enemies, check chests for loot, and find the key that unlocks each room's exit. Spend coins on health and pistol upgrades between fights.
+![KeyLect title art with a large gold and silver key](assets/images/title.png)
 
-## Run locally
+KeyLect is an endless top-down shooter prototype created for [ScoreSpace Jam #26](https://itch.io/jam/scorejam26/rate/2125507). Fight enemies, open chests, and find the key to each room's exit. Spend coins on health and pistol upgrades as you try to survive as long as you can.
+
+[Windows build and original source archive on itch.io](https://bigal25.itch.io/keylect)
+
+![KeyLect cover art showing the player and a red demon beside a gold key](docs/images/keylect-cover.png)
+
+## Run from source
 
 Run these commands with Python 3 from the repository root.
 
@@ -10,6 +16,10 @@ Run these commands with Python 3 from the repository root.
 python3 -m pip install -r requirements.txt
 python3 main.py
 ```
+
+This repository includes a Python 3.14 fix for spawning enemies and chests.
+
+## Controls
 
 | Input | Action |
 | --- | --- |
@@ -24,6 +34,12 @@ python3 main.py
 - `main.py` handles room generation, combat, loot, shops, and the game loop.
 - `text.py` renders game text, and `sprite.py` provides sprite-sheet helpers.
 - `assets/` contains artwork, music, sound effects, and fonts.
+
+## Game credits
+
+- Art — Hunter-Of-Artemis
+- Audio — Artigence
+- Programming — Alchitect
 
 ## Font credits
 
