@@ -4,6 +4,8 @@
 
 KeyLect is an endless top-down shooter prototype created for [ScoreSpace Jam #26](https://itch.io/jam/scorejam26/rate/2125507). Fight enemies, open chests, and find the key to each room's exit. Spend coins on health and pistol upgrades as you try to survive as long as you can.
 
+ScoreSpace Jam #26: #109 overall and #92 in Gameplay. The jam had 144 entries; this result is based on 2 ratings. [Results](https://itch.io/jam/scorejam26/rate/2125507)
+
 [Windows build and original source archive on itch.io](https://bigal25.itch.io/keylect)
 
 ![KeyLect cover art showing the player and a red demon beside a gold key](docs/images/keylect-cover.png)
