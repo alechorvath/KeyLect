@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+
+# Optional local fonts from the original archive
+/assets/fonts/tales_of_scare_fx.ttf
+/assets/fonts/tales_of_scare_fx_filled.ttf
